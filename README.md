@@ -1,6 +1,6 @@
 # ⚡ TinyTask-Modern — Zombi Yazılım Diriltme Projesi
 
-> **Ders:** YZM-A615 — İleri Ajanik Kodlama (Canlı Görev & "Zombiyi Dirilt" Ödevi)  
+> **Ders:** YZM379 — İleri Ajanik Kodlama (Canlı Görev & "Zombiyi Dirilt" Ödevi)  
 > **Yaklaşım:** Clean-Room Reverse Engineering, Spec-Driven Development, Gamification & Eval-First Guardrails
 
 ---
